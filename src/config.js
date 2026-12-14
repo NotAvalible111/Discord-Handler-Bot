@@ -3,7 +3,7 @@ module.exports = {
     // BOT INFO //
     prefix: process.env.prefix || '!',
     ownerID: '752340405688729650', // Tu ID de usuario de discord
-    devBy: '|| Mi Nombre de desarrollador Pro',
+    devBy: '|| Mi Nombre de desarrollador Pro Max Ultra',
     noPerms: `**USTED NO DISPONE** de los permisos requeridos para usar este comando!`, //ESTO LO PUEDE MODIFICAR COMO LE GUSTE
 
     // COLORS //
