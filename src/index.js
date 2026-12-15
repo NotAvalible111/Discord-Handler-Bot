@@ -1,3 +1,4 @@
+process.exit(1);
 require('dotenv').config();
 const { Client, GatewayIntentBits, Collection, EmbedBuilder, REST, Routes } = require('discord.js');
 const { connectDatabase } = require('./database/conection.js');
