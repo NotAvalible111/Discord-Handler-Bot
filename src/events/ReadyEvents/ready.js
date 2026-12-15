@@ -6,7 +6,7 @@ module.exports = {
     once: true,
     execute(client) {
         console.log(`${color.torquise}\n╔═══════════════════════════════════════╗`);
-        console.log(`${color.torquise}║ Bot conectado como${client.user.tag} ║`);
+        console.log(`${color.torquise}║ Bot conectado como ${client.user.tag} ║`);
         console.log(`${color.torquise}╚═══════════════════════════════════════╝\n`);
         
         folderLoader(client);
